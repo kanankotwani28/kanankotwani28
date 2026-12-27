@@ -7,7 +7,10 @@ sources:
   - code: README.md
   - code: scripts/make_art.py
   - code: .github/workflows/snake.yml
-verified_at: 4a69798
+  - code: profile_card_dark.svg
+  - code: profile_card_light.svg
+  - code: terminal.svg
+verified_at: 60d4386
 ---
 
 `README.md` is what GitHub shows on the profile page. It embeds three generated images
