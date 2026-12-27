@@ -1,39 +1,99 @@
-# Kanan Kotwani
+<div align="center">
 
-**I build systems around language models and machine learning, then measure whether they work.**
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,100:0A66C2&height=180&section=header&text=Hey%2C%20I'm%20Kanan!&fontSize=48&fontColor=ffffff&fontAlignY=38&desc=AI%20Engineer%20in%20the%20making%20%C2%B7%20LLMs%20%C2%B7%20RAG%20%C2%B7%20Deep%20Learning&descAlignY=58&descSize=18" width="100%" alt="Hey, I'm Kanan!"/>
 
-AI and ML undergraduate at BIT Mesra, and research assistant on the Legal Lens project, working on hybrid retrieval with Qdrant and Neo4j.
+<img src="https://readme-typing-svg.demolab.com/?font=Fira+Code&size=20&pause=1000&color=0A66C2&center=true&vCenter=true&width=700&lines=LLMs+%7C+RAG+%7C+Deep+Learning;I+build+things+from+scratch" alt="LLMs, RAG, deep learning. I build things from scratch."/>
 
-[Email](mailto:kanankotwani28@gmail.com) · [LinkedIn](https://www.linkedin.com/in/kanan-kotwani) · [LeetCode](https://leetcode.com/u/kanankotwani28/)
+</div>
 
-## Featured work
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="profile_card_dark.svg">
+    <img alt="Terminal-style profile card for Kanan Kotwani" src="profile_card_light.svg">
+  </picture>
+</p>
 
-| Project | What it does | Where it stands |
-| :--- | :--- | :--- |
-| **[Schema-constrained extraction](https://github.com/kanankotwani28/constrained-llm-extraction)** | Grammar-constrained decoding for a 4-bit Qwen2.5-1.5B. Strict schema validity went from 20.1% to 100% on validation data. | In progress. Field accuracy is 26.6% before fine-tuning. |
-| **[LLM inference roofline](https://github.com/kanankotwani28/llm-roofline-benchmark)** | Throughput model and compressed KV caches. INT8 saved 46.9% of KV memory for 1.98% higher perplexity. | CPU results only. GPU throughput not yet measured. |
-| **[Private EEG classification](https://github.com/kanankotwani28/eeg-detection)** | Federated, differentially private depression classifiers. Federated AUC matched central (0.77). Strong privacy lowered it to 0.64. | Research benchmark, not a diagnostic tool. |
-| **[Intrusion detector robustness](https://github.com/kanankotwani28/network-intrusion-detector)** | Tests whether pacing traffic evades a detector. Hardening cut weight on timing features from 16.8% to 3.8%. | Evaluation done. Evasion result inconclusive because of dataset flaws. |
-| **[Concord](https://github.com/kanankotwani28/concord)** | Turns duplicated, late and missing payment webhooks into one exactly-once stream of payment state. | Core engine built on simulated gateways. AI layer next. |
+<h4 align="center"><samp>AI Engineer in the making, researcher, and builder from first principles</samp></h4>
 
-## More projects
+<div>
+<img align="right" src="terminal.svg" width="40%" alt="Animated terminal listing current projects"/>
+<br>
 
-- **[Sentinel AI](https://github.com/kanankotwani28/sentinel-ai):** screens prompts for jailbreaks and injections.
-- **[Transformer fundamentals](https://github.com/kanankotwani28/llm-fundamentals):** tokenization through multi-head attention, step by step.
-- **[Mini search engine](https://github.com/kanankotwani28/mini-search-engine):** TF-IDF ranking written from scratch.
-- **[Atomity multi-cloud view](https://github.com/kanankotwani28/atomity-multicloud):** animated cloud-cost interface ([live demo](https://atomity-multicloud-9stv.vercel.app/)).
+<ul>
+<li>👩‍💻 <samp><b>Research Assistant on the Legal Lens project</b></samp></li>
+<li>🎓 <samp><b>B.Tech in AI and ML (2023-2028), BIT Mesra, 9.37 GPA</b></samp></li>
+<li>🔭 <samp>Working on schema-constrained extraction with small language models</samp></li>
+<li>🌱 <samp>Learning LLM fine-tuning, RAG and ML system design</samp></li>
+<li>👯 <samp>Open to collaborating on LLM, retrieval and NLP projects</samp></li>
+<li>💬 <samp>Ask me about LLMs, Transformers, PyTorch, DSA and React</samp></li>
+<li>⚡ <samp>Fun fact: I enjoy building things from scratch more than using black-box libraries</samp></li>
+</ul>
+</div>
 
-## Toolbox
+<br clear="right">
 
-| Area | Tools |
-| :--- | :--- |
-| Languages | Python, Java, C++, TypeScript |
-| Machine learning | PyTorch, Hugging Face, scikit-learn, LightGBM |
-| Retrieval and data | Qdrant, Neo4j, FAISS, PostgreSQL, SQLite |
-| Web and cloud | FastAPI, React, AWS, Docker |
+---
 
-## Now
+<h3><b><samp>Socials &amp; Links:</samp></b></h3>
+<p align="center">
+<a href="https://www.linkedin.com/in/kanan-kotwani"><img alt="LinkedIn" width="30px" src="https://skills.syvixor.com/api/icons?i=linkedin&radius=40"/></a>
+<a href="https://github.com/kanankotwani28"><img alt="GitHub" width="30px" src="https://skills.syvixor.com/api/icons?i=github&radius=40"/></a>
+<a href="https://leetcode.com/u/kanankotwani28/"><img alt="LeetCode" width="30px" src="https://skills.syvixor.com/api/icons?i=leetcode&radius=40"/></a>
+<a href="mailto:kanankotwani28@gmail.com"><img alt="Email" width="30px" src="https://skillicons.dev/icons?i=gmail"/></a>
+</p>
 
-Learning LLM training and fine-tuning, retrieval-augmented generation and ML system design. Open to collaborating on LLM, retrieval and NLP projects.
+---
 
-I enjoy building things from scratch more than using black-box libraries.
+<h3><b><samp>Experiences:</samp></b></h3>
+<ul>
+<li>🔬 <b>Research Assistant, Legal Lens</b> (Dec 2025 to present): knowledge graph and data pipeline, hybrid retrieval with Qdrant and Neo4j</li>
+</ul>
+
+---
+
+<h3><b><samp>Featured Projects:</samp></b></h3>
+
+- [Schema-constrained extraction](https://github.com/kanankotwani28/constrained-llm-extraction): strict schema validity from 20.1% to 100% on validation data (in progress)
+- [LLM inference roofline](https://github.com/kanankotwani28/llm-roofline-benchmark): INT8 KV cache saved 46.9% memory for 1.98% higher perplexity (CPU results)
+- [Private EEG classification](https://github.com/kanankotwani28/eeg-detection): federated AUC matched central, 0.77 (research benchmark, not diagnostic)
+- [Intrusion detector robustness](https://github.com/kanankotwani28/network-intrusion-detector): weight on timing features cut from 16.8% to 3.8%
+- [Concord](https://github.com/kanankotwani28/concord): exactly-once payment state from unreliable webhooks, on simulated gateways
+
+---
+
+<h3><b><samp>Skills</samp></b></h3>
+
+<h4><b><samp>Languages</samp></b></h4>
+
+![Languages](https://skills.syvixor.com/api/icons?i=cpp,python,java,js&perline=18) ![Languages](https://skillicons.dev/icons?i=c,ts)
+
+<h4><b><samp>Machine Learning</samp></b></h4>
+
+![Machine Learning](https://skillicons.dev/icons?i=pytorch,tensorflow,sklearn)
+
+<h4><b><samp>Frontend</samp></b></h4>
+
+![Frontend](https://skills.syvixor.com/api/icons?i=html,css,tailwind,react&perline=18)
+
+<h4><b><samp>Backend and Testing</samp></b></h4>
+
+![Backend and Testing](https://skillicons.dev/icons?i=django,flask,fastapi,jest,selenium) ![Backend and Testing](https://skills.syvixor.com/api/icons?i=postman&perline=18)
+
+<h4><b><samp>Database</samp></b></h4>
+
+![Database](https://skills.syvixor.com/api/icons?i=postgresql,mysql,sqlite,firebase&perline=18)
+
+<h4><b><samp>Cloud and Tools</samp></b></h4>
+
+![Cloud and Tools](https://skillicons.dev/icons?i=aws,gcp,azure) ![Cloud and Tools](https://skills.syvixor.com/api/icons?i=git,docker,linux,figma&perline=18)
+
+---
+
+<h3><b><samp>Contribution Graph</samp></b></h3>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/kanankotwani28/kanankotwani28/output/github-contribution-grid-snake-dark.svg">
+  <img alt="Snake animation over my contribution graph" src="https://raw.githubusercontent.com/kanankotwani28/kanankotwani28/output/github-contribution-grid-snake.svg">
+</picture>
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,100:0A66C2&height=100&section=footer" width="100%" alt=""/>
