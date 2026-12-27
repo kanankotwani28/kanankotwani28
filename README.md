@@ -1,30 +1,39 @@
-<h1 align="center">Hi 👋, I'm Kanan Kotwani</h1>
-<h3 align="center">AI Engineer in the making | LLMs • RAG • Deep Learning</h3>
+# Kanan Kotwani
 
-<p align="left"> <img src="https://komarev.com/ghpvc/?username=kanankotwani28&label=Profile%20views&color=0e75b6&style=flat" alt="kanankotwani28" /> </p>
+**I build systems around language models and machine learning, then measure whether they work.**
 
-- 🔭 I’m currently working on [LLM From Scratch](https://github.com/kanankotwani28/LLM-scratch)
+AI and ML undergraduate at BIT Mesra, and research assistant on the Legal Lens project, working on hybrid retrieval with Qdrant and Neo4j.
 
-- 🌱 I’m currently learning **Transformers & Attention Mechanisms Large Language Models (training & fine-tuning) Retrieval-Augmented Generation (RAG) PyTorch & ML system design Research paper implementation**
+[Email](mailto:kanankotwani28@gmail.com) · [LinkedIn](https://www.linkedin.com/in/kanankotwani) · [LeetCode](https://leetcode.com/u/kanankotwani28/)
 
-- 👯 I’m looking to collaborate on [AI / ML projects (LLMs, RAG, NLP, research-driven systems)](https://github.com/kanankotwani28)
+## Featured work
 
-- 🤝 I’m looking for help with [RAG + Knowledge Graph based intelligent systems](https://github.com/kanankotwani28)
+| Project | What it does | Where it stands |
+| :--- | :--- | :--- |
+| **[Schema-constrained extraction](https://github.com/kanankotwani28/constrained-llm-extraction)** | Grammar-constrained decoding for a 4-bit Qwen2.5-1.5B. Strict schema validity went from 20.1% to 100% on validation data. | In progress. Field accuracy is 26.6% before fine-tuning. |
+| **[LLM inference roofline](https://github.com/kanankotwani28/llm-roofline-benchmark)** | Throughput model and compressed KV caches. INT8 saved 46.9% of KV memory for 1.98% higher perplexity. | CPU results only. GPU throughput not yet measured. |
+| **[Private EEG classification](https://github.com/kanankotwani28/eeg-detection)** | Federated, differentially private depression classifiers. Federated AUC matched central (0.77). Strong privacy lowered it to 0.64. | Research benchmark, not a diagnostic tool. |
+| **[Intrusion detector robustness](https://github.com/kanankotwani28/network-intrusion-detector)** | Tests whether pacing traffic evades a detector. Hardening cut weight on timing features from 16.8% to 3.8%. | Evaluation done. Evasion result inconclusive because of dataset flaws. |
+| **[Concord](https://github.com/kanankotwani28/concord)** | Turns duplicated, late and missing payment webhooks into one exactly-once stream of payment state. | Core engine built on simulated gateways. AI layer next. |
 
-- 💬 Ask me about **LLMs, Transformers, PyTorch, DSA, Competitive Programming, React**
+## More projects
 
-- 📫 How to reach me **kanankotwani28@gmail.com**
+- **[Sentinel AI](https://github.com/kanankotwani28/sentinel-ai):** screens prompts for jailbreaks and injections.
+- **[Transformer fundamentals](https://github.com/kanankotwani28/llm-fundamentals):** tokenization through multi-head attention, step by step.
+- **[Mini search engine](https://github.com/kanankotwani28/mini-search-engine):** TF-IDF ranking written from scratch.
+- **[Atomity multi-cloud view](https://github.com/kanankotwani28/atomity-multicloud):** animated cloud-cost interface ([live demo](https://atomity-multicloud-9stv.vercel.app/)).
 
-- ⚡ Fun fact **I enjoy building things from scratch more than using black-box libraries**
+## Toolbox
 
-<h3 align="left">Connect with me:</h3>
-<p align="left">
-</p>
+| Area | Tools |
+| :--- | :--- |
+| Languages | Python, Java, C++, TypeScript |
+| Machine learning | PyTorch, Hugging Face, scikit-learn, LightGBM |
+| Retrieval and data | Qdrant, Neo4j, FAISS, PostgreSQL, SQLite |
+| Web and cloud | FastAPI, React, AWS, Docker |
 
-<h3 align="left">Languages and Tools:</h3>
-<p align="left"> <a href="https://aws.amazon.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/amazonwebservices/amazonwebservices-original-wordmark.svg" alt="aws" width="40" height="40"/> </a> <a href="https://azure.microsoft.com/en-in/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/microsoft_azure/microsoft_azure-icon.svg" alt="azure" width="40" height="40"/> </a> <a href="https://www.cprogramming.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/c/c-original.svg" alt="c" width="40" height="40"/> </a> <a href="https://www.chartjs.org" target="_blank" rel="noreferrer"> <img src="https://www.chartjs.org/media/logo-title.svg" alt="chartjs" width="40" height="40"/> </a> <a href="https://www.w3schools.com/cpp/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/cplusplus/cplusplus-original.svg" alt="cplusplus" width="40" height="40"/> </a> <a href="https://www.w3schools.com/css/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original-wordmark.svg" alt="css3" width="40" height="40"/> </a> <a href="https://www.djangoproject.com/" target="_blank" rel="noreferrer"> <img src="https://cdn.worldvectorlogo.com/logos/django.svg" alt="django" width="40" height="40"/> </a> <a href="https://www.figma.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/figma/figma-icon.svg" alt="figma" width="40" height="40"/> </a> <a href="https://firebase.google.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/firebase/firebase-icon.svg" alt="firebase" width="40" height="40"/> </a> <a href="https://flask.palletsprojects.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/pocoo_flask/pocoo_flask-icon.svg" alt="flask" width="40" height="40"/> </a> <a href="https://cloud.google.com" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/google_cloud/google_cloud-icon.svg" alt="gcp" width="40" height="40"/> </a> <a href="https://git-scm.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" alt="git" width="40" height="40"/> </a> <a href="https://www.w3.org/html/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original-wordmark.svg" alt="html5" width="40" height="40"/> </a> <a href="https://jasmine.github.io/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/jasmine/jasmine-icon.svg" alt="jasmine" width="40" height="40"/> </a> <a href="https://www.java.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg" alt="java" width="40" height="40"/> </a> <a href="https://jestjs.io" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/jestjsio/jestjsio-icon.svg" alt="jest" width="40" height="40"/> </a> <a href="https://www.linux.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/linux/linux-original.svg" alt="linux" width="40" height="40"/> </a> <a href="https://www.mysql.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original-wordmark.svg" alt="mysql" width="40" height="40"/> </a> <a href="https://pandas.pydata.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/2ae2a900d2f041da66e950e4d48052658d850630/icons/pandas/pandas-original.svg" alt="pandas" width="40" height="40"/> </a> <a href="https://www.postgresql.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/postgresql/postgresql-original-wordmark.svg" alt="postgresql" width="40" height="40"/> </a> <a href="https://postman.com" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/getpostman/getpostman-icon.svg" alt="postman" width="40" height="40"/> </a> <a href="https://www.python.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="python" width="40" height="40"/> </a> <a href="https://pytorch.org/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/pytorch/pytorch-icon.svg" alt="pytorch" width="40" height="40"/> </a> <a href="https://reactjs.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original-wordmark.svg" alt="react" width="40" height="40"/> </a> <a href="https://scikit-learn.org/" target="_blank" rel="noreferrer"> <img src="https://upload.wikimedia.org/wikipedia/commons/0/05/Scikit_learn_logo_small.svg" alt="scikit_learn" width="40" height="40"/> </a> <a href="https://seaborn.pydata.org/" target="_blank" rel="noreferrer"> <img src="https://seaborn.pydata.org/_images/logo-mark-lightbg.svg" alt="seaborn" width="40" height="40"/> </a> <a href="https://www.selenium.dev" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/detain/svg-logos/780f25886640cef088af994181646db2f6b1a3f8/svg/selenium-logo.svg" alt="selenium" width="40" height="40"/> </a> <a href="https://www.sqlite.org/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/sqlite/sqlite-icon.svg" alt="sqlite" width="40" height="40"/> </a> <a href="https://tailwindcss.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/tailwindcss/tailwindcss-icon.svg" alt="tailwind" width="40" height="40"/> </a> <a href="https://www.tensorflow.org" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/tensorflow/tensorflow-icon.svg" alt="tensorflow" width="40" height="40"/> </a> </p>
+## Now
 
-<p><img align="center" src="https://github-readme-stats.vercel.app/api/top-langs?username=kanankotwani28&show_icons=true&locale=en&layout=compact" alt="kanankotwani28" /></p>
+Learning LLM training and fine-tuning, retrieval-augmented generation and ML system design. Open to collaborating on LLM, retrieval and NLP projects.
 
-<p><img align="center" src="https://github-readme-streak-stats.herokuapp.com/?user=kanankotwani28&" alt="kanankotwani28" /></p>
-
+I enjoy building things from scratch more than using black-box libraries.
