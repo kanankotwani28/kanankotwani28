@@ -26,14 +26,15 @@ ART = r"""
 
 INFO = [
     ("title", "kanan@github"),
-    ("Role", "Research Assistant, Legal Lens"),
+    ("Role", "Mobile Developer Intern, PanScience AI"),
+    ("Next", "Application Engineer Intern, Google"),
     ("Study", "B.Tech AI and ML, BIT Mesra"),
-    ("Languages", "Python, Java, C++, TypeScript"),
+    ("Languages", "Java, Python, C, JavaScript, SQL"),
     ("", ""),
     ("title", "Focus"),
-    ("Models", "LLMs, Transformers, fine-tuning"),
-    ("Retrieval", "RAG, knowledge graphs"),
-    ("Also", "DSA, competitive programming"),
+    ("Backend", "Spring Boot, FastAPI, event-driven"),
+    ("Cloud", "AWS, Docker, Terraform"),
+    ("AI", "RAG, LLMs, knowledge graphs"),
     ("", ""),
     ("title", "Find me"),
     ("GitHub", "github.com/kanankotwani28"),
@@ -58,15 +59,15 @@ def card(c):
             out.append(f'<text x="330" y="{y}" fill="{c["accent"]}" font-weight="bold">{value} {rule}</text>')
         elif key:
             out.append(f'<text x="330" y="{y}" fill="{c["muted"]}">{key}: <tspan fill="{c["text"]}">{escape(value)}</tspan></text>')
-    return svg(720, 320, c["bg"], "".join(out))
+    return svg(720, 340, c["bg"], "".join(out))
 
 
 def terminal():
     c = THEMES["dark"]
     lines = [
-        ("$ whoami", "accent"), ("kanan: builds it, then measures it", "text"),
-        ("$ ls projects/", "accent"), ("extraction/  roofline/  eeg/", "text"), ("nids/  concord/", "text"),
-        ("$ cat now.txt", "accent"), ("fine-tuning LLMs and RAG", "text"),
+        ("$ whoami", "accent"), ("kanan: software engineer, AI/ML", "text"),
+        ("$ ls projects/", "accent"), ("concord/  event-booking/", "text"), ("sentinel/  extraction/", "text"),
+        ("$ cat now.txt", "accent"), ("backends that survive retries", "text"),
     ]
     out = [f'<circle cx="{18 + i * 18}" cy="18" r="5" fill="{f}"/>' for i, f in enumerate(("#ff5f56", "#ffbd2e", "#27c93f"))]
     for i, (line, colour) in enumerate(lines):
