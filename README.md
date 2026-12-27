@@ -36,6 +36,7 @@
 
 <h3><b><samp>Socials &amp; Links:</samp></b></h3>
 <p align="center">
+<a href="https://kanankotwani28.github.io/portfolio/"><img alt="Portfolio" width="30px" src="https://skills.syvixor.com/api/icons?i=googlechrome&radius=40"/></a>
 <a href="https://www.linkedin.com/in/kanan-kotwani/"><img alt="LinkedIn" width="30px" src="https://skills.syvixor.com/api/icons?i=linkedin&radius=40"/></a>
 <a href="https://github.com/kanankotwani28"><img alt="GitHub" width="30px" src="https://skills.syvixor.com/api/icons?i=github&radius=40"/></a>
 <a href="https://leetcode.com/u/kanankotwani28/"><img alt="LeetCode" width="30px" src="https://skills.syvixor.com/api/icons?i=leetcode&radius=40"/></a>
