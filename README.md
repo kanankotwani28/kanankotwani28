@@ -4,7 +4,7 @@
 
 AI and ML undergraduate at BIT Mesra, and research assistant on the Legal Lens project, working on hybrid retrieval with Qdrant and Neo4j.
 
-[Email](mailto:kanankotwani28@gmail.com) · [LinkedIn](https://www.linkedin.com/in/kanankotwani) · [LeetCode](https://leetcode.com/u/kanankotwani28/)
+[Email](mailto:kanankotwani28@gmail.com) · [LinkedIn](https://www.linkedin.com/in/kanan-kotwani) · [LeetCode](https://leetcode.com/u/kanankotwani28/)
 
 ## Featured work
 
